@@ -1,838 +1,228 @@
 <!doctype html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="UTF-8" name="description" content="Sudarshanan's personal website">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sudarshanan</title>
-  <link rel="icon" href="images/SG.png"/>
+  <title>Sudarshanan · AI Engineer</title>
+  <meta name="description" content="Sudarshanan is an AI Engineer at Freedom Finance Australia in Melbourne, building multi-agent AI systems with LangGraph, CrewAI and AWS Bedrock AgentCore.">
+  <meta property="og:title" content="Sudarshanan · AI Engineer">
+  <meta property="og:description" content="AI Engineer at Freedom Finance Australia, Melbourne.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="images/SG.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-  <link rel="stylesheet" type="text/css" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
   <script defer data-domain="sudarshanangss.github.io" src="https://plausible.io/js/script.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
-  <script src="js/script.js"></script>
+  <script defer src="js/script.js"></script>
 </head>
 <body>
-  <div class="home-page">
-    <nav class="navbar navbar-expand-lg navbar-light">
-      <div class="container-fluid" id="navTabs">
-        <a class="navbar-brand text-white brand">
-          <img src="images/SG.png" class="d-inline-block align-top ms-2 rounded logo" alt="" loading="eager" decoding="async">
-            Sudarshanan
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#headerNavbar" aria-controls="headerNavbar" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-end" id="headerNavbar">
-          <div class="navbar-nav">
-            <a class="nav-item nav-link text-white font-family fs-a" href="index.html#project-focus" data-section="projects">Projects</a>
-            <a class="nav-item nav-link text-white font-family fs-a ms-3" href="index.html#abt" data-section="about">About</a>
-            <a class="nav-item nav-link text-white font-family fs-a ms-3" href="index.html#edu" data-section="edu">Education</a>
-            <div class="nav-item dropdown ms-3">
-              <a class="nav-link dropdown-toggle text-white font-family fs-a" data-section="skills" id="skillsDropdown" data-bs-toggle="dropdown" aria-expanded="false">Skills</a>
-              <ul class="dropdown-menu bg-dark" aria-labelledby="skillsDropdown">
-                <li><a class="dropdown-item font-family fs-a hover-effect" href="index.html#skill">Technical Skills</a></li>
-                <li><a class="dropdown-item font-family fs-a hover-effect" href="index.html#cert">Certifications</a></li>
-              </ul>
-            </div>
-            <a class="nav-item nav-link text-white font-family fs-a ms-3" href="index.html#work" data-section="work">Work</a>
-          </div>
-        </div>
+  <div class="page">
+
+    <header class="intro">
+      <img class="photo" src="images/headshot.jpg" alt="Sudarshanan" width="800" height="1000">
+      <div>
+        <h1>Sudarshanan</h1>
+        <p class="tagline">AI Engineer at Freedom Finance Australia, Melbourne</p>
       </div>
-    </nav>
-    <div class="text-center">
-      <img class="profile" src="images/sudarshanan_profile.png" alt="Sudarshanan-Profile-Img" loading="eager" decoding="async"/>
-      <p class="text-white font-family fs-h1 mt-2 mb-0">I'm Sudarshanan</p>
-      <p class="hero-value mb-2">AI Engineer | Agentic Systems & LLMs | 3+ Years Industry Experience</p>
-      <div class="mx-auto text-center">
-        <a href="https://www.linkedin.com/in/sudarshanan-santharam-9a596a192/" target="_blank"><img class="contact ms-3 mt-0 mb-2 pulse" src="images/linkedin.png" alt="LinkedIn" loading="lazy" decoding="async"/></a>
-        <a href="https://github.com/SudarshananGSS" target="_blank"><img class="contact ms-3 mt-0 mb-2 pulse bg-dark rounded-pill" src="images/github1.png" alt="GitHub" loading="lazy" decoding="async"/></a>
-        <a href="mailto:sudarshanangss@gmail.com" target="_blank"><img class="contact ms-3 mt-0 mb-2 pulse" src="images/gmail.png" alt="Gmail" loading="lazy" decoding="async"/></a>
-        <a href="SudarshananResume_1.pdf" target="_blank" download><img class="contact ms-3 mt-0 mb-2 pulse" src="images/curriculum-vitae.png" alt="Resume" loading="lazy" decoding="async"/></a>
-      </div>
-      <p class="text-white font-family-h3 mt-3 mb-0">Designing and deploying multi-agent AI systems in production.</p>
-    </div>
-  </div>
-  <div class="mx-auto w-75 text-center" id="abt">
-      <p class="text-dark mt-3 fs-h1">About</p>
-      <p class="text-dark fs-p">AI Engineer @ Freedom Finance Australia | Master of Information Technology (Intelligent Systems) at RMIT</p>
-      <ul class="about-highlights font-family-p mt-4 text-start">
-        <li>Own AI automation end to end at Freedom Finance Australia: scoping workflows, architecting solutions, and building multi-agent systems with LangGraph, CrewAI, and AWS Bedrock AgentCore.</li>
-        <li>3+ years of industry engineering experience: from test automation and CI/CD at Ribbon Communications to production agentic AI systems today.</li>
-        <li>Hands-on with RAG pipelines, LLM observability, evaluation frameworks, MCP servers, and context engineering to build secure, governed AI systems in production.</li>
-        <li>Hold a Master of Information Technology (Specialization: Intelligent Systems) from RMIT, with coursework in AI, Deep Learning, and Practical Data Science.</li>
-      </ul>
-      <div class="about-stats-row">
-        <div class="about-stat">
-          <p class="about-stat-value">3+</p>
-          <p class="about-stat-label">Years Experience</p>
-        </div>
-        <div class="about-stat">
-          <p class="about-stat-value">AI Engineer</p>
-          <p class="about-stat-label">Current Role</p>
-        </div>
-        <div class="about-stat">
-          <p class="about-stat-value">Melbourne</p>
-          <p class="about-stat-label">Location</p>
-        </div>
-        <div class="about-stat">
-          <p class="about-stat-value">Open</p>
-          <p class="about-stat-label">To Opportunities</p>
-        </div>
-      </div>
-  </div>
-  <div class="container-fluid project-focus" id="project-focus">
-    <div class="project-focus-shell mx-auto">
-      <p class="project-eyebrow mb-2">Project Portfolio</p>
-      <p class="text-dark fs-h1 mb-2">Featured Engineering Work</p>
-      <p class="project-intro mb-4">
-        Practical, production-oriented projects in Machine Learning, NLP, and software engineering with measurable outcomes.
+    </header>
+
+    <div class="bio">
+      <p>I'm an AI engineer at <a href="https://ffau.com.au" target="_blank" rel="noopener">Freedom Finance Australia</a>, a financial advice firm. Since March 2026 I've built its marketing pipeline, which is in production, its Digital Workforce of AI agents for staff, and the agentic version of its document generation tool. They run on AWS Bedrock AgentCore with Claude models hosted in Australia, and nothing they produce goes live without a person's approval.</p>
+      <p>Before moving into AI I spent nearly three years at Ribbon Communications in Bangalore, building test automation and CI/CD for VoIP and session border controller releases. I hold a Master of IT in Intelligent Systems from RMIT University.</p>
+      <p class="links">
+        <a href="mailto:sudarshanangss@gmail.com">sudarshanangss@gmail.com</a>
+        <a href="https://www.linkedin.com/in/sudarshanan-santharam-9a596a192/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/SudarshananGSS" target="_blank" rel="noopener">GitHub</a>
+        <a href="SudarshananResume_1.pdf" target="_blank" rel="noopener">CV (PDF)</a>
       </p>
-      <div class="row g-3">
-        <div class="col-lg-4 col-md-6">
-          <div class="project-feature-card h-100">
-            <p class="project-feature-title mb-2">Multimodal Deep Learning for Visual Entailment</p>
-            <p class="project-feature-body mb-3">
-              BERT-Small and ResNet-101 fusion architecture for robust image-text inference tasks.
-            </p>
-            <div class="project-metrics mb-3">
-              <span class="project-metric-chip">Accuracy: 88.4%</span>
-              <span class="project-metric-chip">Latency: 120 ms</span>
-              <span class="project-metric-chip">Dataset: 31k pairs</span>
-            </div>
-            <a class="project-feature-link" href="https://github.com/SudarshananGSS/multimodal-visual-entailment" target="_blank">View on GitHub</a>
+    </div>
+
+    <section class="block" id="now">
+      <h2>Current role</h2>
+      <div class="content">
+        <article class="entry entry-main">
+          <img class="logo logo-ff" src="images/logos/freedom-finance.png" alt="Freedom Finance Australia" width="480" height="196">
+          <p class="role"><span class="role-title">AI Engineer</span> <span class="when">March 2026 – present</span></p>
+          <p>I own AI automation across the business: deciding with staff what is worth automating, designing and building it, and getting it into daily use. I also wrote the firm's AI strategy: which agent frameworks to use, deploying on Bedrock AgentCore, keeping client data and models in Australia, leaving calculations to code rather than models, and having a person review anything regulated.</p>
+
+          <div class="work">
+            <p class="role"><span class="role-title">Marketing pipeline</span> <span class="when">In production</span></p>
+            <p>An agent that takes a campaign from CRM data and web research through to written content, images, social posts, blogs and email campaigns, then loads them into Zoho. It runs in eight phases, each a separate call on AgentCore with its own tool list and spending cap, and reaches more than 50 tools through an MCP gateway. A second model checks every piece against an eight-point AFSL compliance checklist and sends it back for up to three rounds of revision. Nothing is published until someone other than the requester approves it, and every approval is logged. The marketing and compliance team use it.</p>
+            <p class="note">Claude Agent SDK, AgentCore Runtime and Gateway, MCP, Supabase, TanStack Start on Vercel, OpenTelemetry</p>
           </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="project-feature-card h-100">
-            <p class="project-feature-title mb-2">Multi-Agent LLM Survey Intelligence Pipeline</p>
-            <p class="project-feature-body mb-3">
-              Retrieval + reranking + stance classification pipeline to generate evidence-backed analysis.
-            </p>
-            <div class="project-metrics mb-3">
-              <span class="project-metric-chip">Precision@10: 0.79</span>
-              <span class="project-metric-chip">Cost reduction: 34%</span>
-              <span class="project-metric-chip">Responses: 12k+</span>
-            </div>
-            <a class="project-feature-link" href="https://github.com/SudarshananGSS/multi-agent-llm-pipeline" target="_blank">View on GitHub</a>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-12">
-          <div class="project-feature-card h-100">
-            <p class="project-feature-title mb-2">QoS-Aware Packet Scheduling with Reinforcement Learning</p>
-            <p class="project-feature-body mb-3">
-              RL-based routing scheduler to optimize packet prioritization across heterogeneous traffic classes.
-            </p>
-            <div class="project-metrics mb-3">
-              <span class="project-metric-chip">Queue delay: -35%</span>
-              <span class="project-metric-chip">Throughput: +22%</span>
-              <span class="project-metric-chip">Convergence: &lt;500 episodes</span>
-            </div>
-            <a class="project-feature-link" href="https://github.com/SudarshananGSS/packet-scheduling-rl" target="_blank">View on GitHub</a>
-          </div>
-        </div>
-      </div>
-      <div class="project-cta-wrap">
-        <a class="project-cta-btn" href="index.html#proj">Explore Full Project Portfolio</a>
-      </div>
-    </div>
-  </div>
-  <div class="container-fluid mx-auto text-center" id="proj">
-    <p class="project-eyebrow mb-2">Full Portfolio</p>
-    <p class="text-dark mt-1 fs-h1">Project Portfolio</p>
-    <p class="project-intro mx-auto mb-4">
-      Selected projects across AI/LLM engineering, Machine Learning, NLP, App Development, and Database Engineering.
-    </p>
-    <div class="proj-grid">
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-nlp">NLP / LLM</span>
-        <p class="proj-card-title">Multi-Agent LLM System for Survey Analysis</p>
-        <p class="proj-card-desc">Multi-agent pipeline combining LLM query expansion, hybrid BM25+FAISS retrieval, LLM reranking, and stance classification — achieving a JS score of 0.308.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/multi-agent-llm-pipeline" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">Multimodal Deep Learning for Visual Entailment</p>
-        <p class="proj-card-desc">BERT-Small and ResNet-101 fusion with Gated Fusion, CBP, and Transformer aggregation for image–text entailment. Accuracy: 88.4%.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/multimodal-visual-entailment" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">White Blood Cell Classification (Multi-Task CNN)</p>
-        <p class="proj-card-desc">Single TF/Keras multi-head CNN classifying WBC types and predicting morphological features from microscopy images using transfer learning.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/white-blood-cell-classification" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">RL-Based Packet Scheduling for QoS Routers</p>
-        <p class="proj-card-desc">RL agent optimizing packet prioritization across traffic classes in a simulated router. Queue delay: -35%, throughput: +22%.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/packet-scheduling-rl" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-nlp">NLP</span>
-        <p class="proj-card-title">Information Retrieval Pipeline</p>
-        <p class="proj-card-desc">End-to-end IR pipeline with HTML cleaning, n-grams, positional indexing, TF-IDF variants, and semantic vector aggregation.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/information-retrieval-pipeline" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">Chatbot Performance Prediction</p>
-        <p class="proj-card-desc">Regression models predicting system capacity (concurrent users) and case count for enterprise chatbot deployments.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/chatbot-performance-regression" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">Wine Quality Prediction and Clustering</p>
-        <p class="proj-card-desc">Regression, classification, and clustering analysis of wine quality using physicochemical data with multiple model comparisons.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/wine-quality-prediction-models" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">Movie Recommendation System</p>
-        <p class="proj-card-desc">Collaborative filtering using kNN and Matrix Factorization on the MovieLens 1M dataset with multiple evaluation metrics.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/movie-recommendation-system" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-ml">Machine Learning</span>
-        <p class="proj-card-title">School-Age Connectivity Data Analysis</p>
-        <p class="proj-card-desc">Python data cleaning and pattern exploration of global internet connectivity for school-age children across 180+ countries.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/global-digital-connectivity-analysis" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-app">App Development</span>
-        <p class="proj-card-title">TheSuperEvent Booking App</p>
-        <p class="proj-card-desc">JavaFX desktop app for event ticket booking with secure login, real-time seat availability, and SQLite-based persistent storage.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/TheSuperEvent-BookingApp" target="_blank">GitHub →</a>
-      </div>
-      <div class="proj-card">
-        <span class="proj-category-badge proj-badge-db">Database</span>
-        <p class="proj-card-title">COVID-19 Vaccination Database</p>
-        <p class="proj-card-desc">End-to-end relational database design, schema creation, and SQL-based analysis of global COVID-19 vaccination data with visualizations.</p>
-        <a class="proj-card-link" href="https://github.com/SudarshananGSS/Database-Design-COVID19-Vaccinations" target="_blank">GitHub →</a>
-      </div>
-    </div>
-  </div>
-    <div class="container-fluid text-center bg-clr" id="edu">
-    <p class="text-dark mt-3 fs-h1">Education</p>
-    <div class="row column-lg">
-      <div class="col-md-3"></div>
-      <div class="col-md-3">
-        <p class="text-dark text-center fw-bold">Jul 2024 - Jul 2026</p>
-        <div class="card bg-dark border border-secondary mx-auto card-img-top">
-            <img class="img-fluid" alt="event-img" src='images/rmit_logo_resize.jpg' loading="lazy" decoding="async">
-            <div class="card-body">
-              <p class="card-text text-white text-center fw-bold mb-0">RMIT University, Melbourne</p>
-              <p class="card-text text-orange mb-0">Master of Information Technology</p>
-            </div>
-         <p></p>
-        </div>
-      </div>
-      <div class="col-md-3">
-        <p class="text-dark text-center fw-bold">Aug 2017 - Jul 2021</p>
-        <div class="card bg-dark border border-secondary mx-auto card-img-top">
-            <img class="img-fluid" alt="event-img" src='images/annauniversity_logo.png' loading="lazy" decoding="async">
-            <div class="card-body">
-              <p class="card-text text-white text-center fw-bold mb-0">St Joseph's College of Engineering, Chennai</p>
-              <p class="card-text text-orange mb-0">Bachelor's In Electronics and Communication Engineering</p>
-              <p class="card-text text-orange mb-0">GPA: 9.03/10</p>
-            </div>
-            <div class="edu-cert-links">
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Degree-Certificate.pdf" target="_blank">Degree Certificate</a>
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Transcript.pdf" target="_blank">Transcript</a>
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Anna-University-Rank-Certificate.pdf" target="_blank">Rank Certificate</a>
-            </div>
-          <p></p>
-        </div>
-      </div>
-      <div class="col-md-3"></div>
-    </div>
-        <div class="row column-sm">
-      <div class="col-sm-12">
-        <p class="text-dark text-center fw-bold ff-p">Jul 2024 – Jul 2026</p>
-        <div class="card bg-dark border border-secondary mx-auto card-img-top">
-            <img class="img-fluid" alt="event-img" src='images/rmit_logo_resize.jpg' loading="lazy" decoding="async">
-            <div class="card-body">
-              <p class="card-text text-white text-center fw-bold ff-p mb-0">RMIT University, Melbourne</p>
-              <p class="card-text text-orange ff-p mb-0">Master of Information Technology</p>
-            </div>
-         <p></p>
-        </div>
-      </div>
-      <div class="col-sm-12 mt-5">
-        <p class="text-dark text-center fw-bold ff-p">Aug 2017 – May 2021</p>
-        <div class="card bg-dark border border-secondary mx-auto card-img-top">
-            <img class="img-fluid" alt="event-img" src='images/annauniversity_logo.png' loading="lazy" decoding="async">
-            <div class="card-body">
-              <p class="card-text text-white text-center fw-bold ff-p mb-0">St Joseph's College of Engineering, Chennai</p>
-              <p class="card-text text-orange ff-p mb-0">Bachelor's In Electronics and Communication Engineering</p>
-              <p class="card-text text-orange ff-p mb-0">GPA: 9.03/10</p>
-            </div>
-            <div class="edu-cert-links">
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Degree-Certificate.pdf" target="_blank">Degree Certificate</a>
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Transcript.pdf" target="_blank">Transcript</a>
-              <a class="edu-cert-btn" href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Anna-University-Rank-Certificate.pdf" target="_blank">Rank Certificate</a>
-            </div>
-          <p></p>
-        </div>
-      </div>
-    </div>
-    <div style="color: #DDDDDD;">*</div>
-  </div>
-  <div class="container-fluid text-center" id="skill">
-    <p class="text-dark mt-3 fs-h1">Technical Skills</p>
-    <div class="skill-cat-grid">
-      <div class="skill-cat-block skill-cat-block--wide">
-        <div class="skill-cat-card skill-cat-card--ai">
-          <p class="skill-cat-label">AI &amp; Agent Engineering</p>
-          <span class="skill-chip skill-chip--ai">LangGraph</span>
-          <span class="skill-chip skill-chip--ai">CrewAI</span>
-          <span class="skill-chip skill-chip--ai">LangChain</span>
-          <span class="skill-chip skill-chip--ai">Claude Agent SDK</span>
-          <span class="skill-chip skill-chip--ai">AWS Bedrock AgentCore</span>
-          <span class="skill-chip skill-chip--ai">Multi-Agent Orchestration</span>
-          <span class="skill-chip skill-chip--ai">RAG</span>
-          <span class="skill-chip skill-chip--ai">FAISS</span>
-          <span class="skill-chip skill-chip--ai">BM25</span>
-          <span class="skill-chip skill-chip--ai">Vector Databases</span>
-          <span class="skill-chip skill-chip--ai">LLM Observability</span>
-          <span class="skill-chip skill-chip--ai">Prompt &amp; Context Engineering</span>
-          <span class="skill-chip skill-chip--ai">n8n</span>
-          <span class="skill-chip skill-chip--ai">MCP Servers</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--lang">
-          <p class="skill-cat-label">Languages</p>
-          <span class="skill-chip">Python</span>
-          <span class="skill-chip">Java</span>
-          <span class="skill-chip">JavaScript</span>
-          <span class="skill-chip">TypeScript</span>
-          <span class="skill-chip">SQL</span>
-          <span class="skill-chip">Shell Scripting</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--backend">
-          <p class="skill-cat-label">Backend &amp; Frameworks</p>
-          <span class="skill-chip">FastAPI</span>
-          <span class="skill-chip">Flask</span>
-          <span class="skill-chip">Node.js</span>
-          <span class="skill-chip">Express</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--cloud">
-          <p class="skill-cat-label">Cloud &amp; DevOps</p>
-          <span class="skill-chip">AWS</span>
-          <span class="skill-chip">Azure</span>
-          <span class="skill-chip">GCP</span>
-          <span class="skill-chip">Docker</span>
-          <span class="skill-chip">Git</span>
-          <span class="skill-chip">Jenkins</span>
-          <span class="skill-chip">Linux</span>
-          <span class="skill-chip">CI/CD</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--ml">
-          <p class="skill-cat-label">ML &amp; Data Science</p>
-          <span class="skill-chip">TensorFlow</span>
-          <span class="skill-chip">PyTorch</span>
-          <span class="skill-chip">Scikit-learn</span>
-          <span class="skill-chip">XGBoost</span>
-          <span class="skill-chip">HuggingFace</span>
-          <span class="skill-chip">Keras</span>
-          <span class="skill-chip">Pandas</span>
-          <span class="skill-chip">NumPy</span>
-          <span class="skill-chip">NLTK</span>
-          <span class="skill-chip">Matplotlib</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--frontend">
-          <p class="skill-cat-label">Frontend</p>
-          <span class="skill-chip">HTML</span>
-          <span class="skill-chip">CSS</span>
-          <span class="skill-chip">React</span>
-        </div>
-      </div>
-      <div class="skill-cat-block">
-        <div class="skill-cat-card skill-cat-card--tools">
-          <p class="skill-cat-label">Tools</p>
-          <span class="skill-chip">Jira</span>
-          <span class="skill-chip">Jupyter</span>
-          <span class="skill-chip">VS Code</span>
-          <span class="skill-chip">Google Colab</span>
-        </div>
-      </div>
-    </div>
-  </div>
-    </div>
-  <div class="container-fluid text-center" id="cert">
-    <p class="text-dark mt-3 fs-h1">Certifications</p>
-    <p class="project-intro mx-auto mb-4">Industry certifications in AI engineering, agent systems, and cloud platforms.</p>
-    <div class="cert-grid">
-      <a class="cert-card" href="https://www.credly.com/badges/faea5e7d-fbda-453b-9461-64f3bcb4c370/public_url" target="_blank">
-        <p class="cert-issuer mb-2">AWS</p>
-        <p class="cert-title">AWS Certified AI Practitioner</p>
-      </a>
-      <a class="cert-card" href="https://learn.microsoft.com/en-us/users/sudarshanangss-9305/credentials/1771599fe1d5f90c" target="_blank">
-        <p class="cert-issuer mb-2">Microsoft</p>
-        <p class="cert-title">Azure AI Fundamentals</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/accomplishments/cfaaac06-809b-475f-9a63-1fac8c5c8a63" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">MCP: Build Rich-Context AI Apps with Anthropic</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/accomplishments/14ab26a9-3669-49ce-8981-87e25600cfca" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">Agent Skills with Anthropic</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/accomplishments/8df0e5fb-365c-43e9-a02d-49dbd2e6030c" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">Safe &amp; Reliable AI via Guardrails</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/certificates/0c68322a-12f0-4336-8aa8-2350fdc7ac94" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">Agentic AI</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/accomplishments/a7e734ff-23be-440f-a8de-94b7edc8fa7d" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">AI Agents in LangGraph</p>
-      </a>
-      <a class="cert-card" href="https://learn.deeplearning.ai/accomplishments/59338dec-594a-45aa-8d1d-a5f4b00c082a" target="_blank">
-        <p class="cert-issuer mb-2">DeepLearning.AI</p>
-        <p class="cert-title">Multi AI Agent Systems with crewAI</p>
-      </a>
-      <a class="cert-card" href="https://www.linkedin.com/learning/certificates/89063031f4280d38def34a4cfa0775b9b6016fabd9e4d50d000c238b96ac8c22/" target="_blank">
-        <p class="cert-issuer mb-2">LinkedIn Learning</p>
-        <p class="cert-title">Build Your Own AI Lab</p>
-      </a>
-      <a class="cert-card" href="https://www.udemy.com/certificate/UC-e35c854b-c311-4ee7-9a13-d9ffcd275829/" target="_blank">
-        <p class="cert-issuer mb-2">Udemy</p>
-        <p class="cert-title">Mastering Amazon Bedrock AgentCore: Bring your PoC to Prod!</p>
-      </a>
-      <div class="cert-card">
-        <p class="cert-issuer mb-2">InterviewReady</p>
-        <p class="cert-title">AI Engineering Course</p>
-      </div>
-    </div>
-  </div>
-  <div class="container-fluid text-center bg-clr" id="work">
-    <p class="text-dark mt-3 fs-h1">Work Experience</p>
-    <p class="work-intro mx-auto mb-4">
-      From software engineering and automation at Ribbon Communications to building production agentic AI systems at Freedom Finance Australia, having previously built an AI exam platform at StudyPulse.
-    </p>
-    <div class="work-timeline mx-auto">
-      <article class="work-item">
-        <span class="work-marker" aria-hidden="true"></span>
-        <div class="card bg-dark border border-secondary work-card work-content">
-          <div class="card-body text-start">
-            <div class="work-brand">
-              <img class="work-logo" src="images/freedom_finance_logo.svg" alt="Freedom Finance Australia Logo" loading="lazy">
-              <div>
-                <p class="card-text text-white mb-1 fw-bold">Freedom Finance Australia</p>
-                <p class="work-dates mb-0">Mar 2026 – Present</p>
-              </div>
-            </div>
-            <p class="card-text text-orange ff-p mt-3 mb-2">AI Engineer</p>
-            <ul class="work-highlights mb-3">
-              <li>Own AI automation from workflow scoping through deployment.</li>
-              <li>Architect, build, and deploy multi-agent AI systems with LangGraph, CrewAI, and AWS Bedrock AgentCore across marketing and financial advisory workflows.</li>
+
+          <div class="work">
+            <p class="role"><span class="role-title">Digital Workforce</span> <span class="when">Deployed, parts in testing</span></p>
+            <p>The firm's set of AI agents for staff. Each agent does one job, and they share one sign-in with MFA, one staff portal and one interface. All of them run on AgentCore with Claude models hosted in Australia, and any write to the CRM or the books waits for a person to approve it.</p>
+            <ul>
+              <li><strong>CRM automation agent.</strong> Writes, deploys and fixes Zoho CRM functions and workflow rules from a plain-English request, with separate sandbox and production environments. Its stack also carries the shared platform: role-based sign-in, the portal, the web firewall and audit logging. I set up online evaluation for it with six AgentCore evaluators, from goal success to tool selection.</li>
+              <li><strong>CRM data analyst.</strong> Answers questions about the client book by writing CRM queries through read-only tools, and returns tables, charts and Excel files. I wrote LLM-as-judge evaluators for its query accuracy and answer quality.</li>
+              <li><strong>Xero accounting agent.</strong> Lets finance staff query the books and prepare bookkeeping, acting in Xero as the signed-in user. Each of the 39 Xero tools it can call is classified by risk, and payments, journals and voids need a second approver. It currently runs against Xero's demo company.</li>
+              <li><strong>Investment research agent.</strong> Researches ASX ETFs, LICs and shares with multi-agent LangGraph runs. A person starts each run, spending is capped, and a page compares past calls with what happened three months later.</li>
+              <li><strong>Email campaign agent.</strong> Drafts campaign emails from the firm's templates, checks them for the required advice and past-performance warnings, and passes approved drafts to Zoho Marketing Automation. It never sends.</li>
+              <li><strong>Client insights agent.</strong> A prototype that maps clients, households and referrers as a graph, so far on made-up data.</li>
             </ul>
-            <p class="text-end mb-0"><a class="card-text text-warning ff-p text-decoration-none" onclick="show_modal('ffa')">Read More ></a></p>
+            <p class="note">Strands Agents, AgentCore Runtime, Gateway, Memory, Identity and Code Interpreter, MCP, LangGraph, Cognito, AWS WAF and CloudTrail, AWS CDK, a shared React and Cloudscape UI package</p>
           </div>
-        </div>
-      </article>
-      <article class="work-item">
-        <span class="work-marker" aria-hidden="true"></span>
-        <div class="card bg-dark border border-secondary work-card work-content">
-          <div class="card-body text-start">
-            <div class="work-brand">
-              <img class="work-logo" src="images/studypulse_logo.svg" alt="StudyPulse Logo" loading="lazy">
-              <div>
-                <p class="card-text text-white mb-1 fw-bold">StudyPulse</p>
-                <p class="work-dates mb-0">Mar 2026 – Jun 2026</p>
-              </div>
-            </div>
-            <p class="card-text text-orange ff-p mt-3 mb-2">AI Engineer (Internship)</p>
-            <ul class="work-highlights mb-3">
-              <li>Building a full-stack AI exam platform with FastAPI and TypeScript, containerised with Docker on Digital Ocean.</li>
-              <li>Designing AI pipeline for contextual question generation and automated grading from course material.</li>
+
+          <div class="work">
+            <p class="role"><span class="role-title">Document generation</span> <span class="when">In development</span></p>
+            <p>Advisers use an internal app to turn a household's details into formal client documents. I'm building its agentic version:</p>
+            <ul>
+              <li>a LangGraph pipeline that writes, checks and repairs each section;</li>
+              <li>strategy and product agents whose suggestions the adviser accepts or rejects;</li>
+              <li>a copilot that can only propose edits, never make them.</li>
             </ul>
-            <p class="text-end mb-0"><a class="card-text text-warning ff-p text-decoration-none" onclick="show_modal('sp')">Read More ></a></p>
+            <p>It is tested against a frozen set of approved documents. A learning loop that picks up patterns from advisers' edits runs in shadow mode, so nothing it learns reaches advisers yet. I also moved the app's backend onto AWS in a development environment.</p>
+            <p>Before this, I built a prototype that takes an adviser's meeting transcript through a 25-step LangGraph pipeline to a file note, fact-find and draft document, stopping five times for the adviser to review.</p>
+            <p class="note">LangGraph, Strands Agents, AgentCore Runtime and Memory, AWS CDK, Lambda, Cognito</p>
           </div>
-        </div>
-      </article>
-      <article class="work-item">
-        <span class="work-marker" aria-hidden="true"></span>
-        <div class="card bg-dark border border-secondary work-card work-content">
-          <div class="card-body text-start">
-            <div class="work-brand">
-              <img class="work-logo" src="images/ribbon_logo.png" alt="Ribbon Communications Logo" loading="lazy">
-              <div>
-                <p class="card-text text-white mb-1 fw-bold">Ribbon Communications</p>
-                <p class="work-dates mb-0">Apr 2024 - Jun 2024</p>
-              </div>
-            </div>
-            <p class="card-text text-orange ff-p mt-3 mb-2">Senior Engineering Technical Analyst</p>
-            <ul class="work-highlights mb-3">
-              <li>Modernized automation and validation workflows for VoIP and SBC releases.</li>
-              <li>Improved release stability through stronger performance and reliability testing.</li>
+
+          <div class="work">
+            <p class="role"><span class="role-title">Smaller pieces</span></p>
+            <ul>
+              <li>A scheduled check of superannuation in Xero Payroll against the previous ten pay cycles. It emails a report of anything unusual. There's deliberately no AI in it, and I documented why payment approval stays manual.</li>
+              <li>Narrated explainer videos for client emails about rate changes and economic reports, built in code with Remotion, ElevenLabs voices and Whisper-timed animation.</li>
+              <li>The online intake form that new client leads fill in.</li>
             </ul>
-            <p class="text-end mb-0"><a class="card-text text-warning ff-p text-decoration-none" onclick="show_modal('seta')">Read More ></a></p>
           </div>
-        </div>
-      </article>
-      <article class="work-item">
-        <span class="work-marker" aria-hidden="true"></span>
-        <div class="card bg-dark border border-secondary work-card work-content">
-          <div class="card-body text-start">
-            <div class="work-brand">
-              <img class="work-logo" src="images/ribbon_logo.png" alt="Ribbon Communications Logo" loading="lazy">
-              <div>
-                <p class="card-text text-white mb-1 fw-bold">Ribbon Communications</p>
-                <p class="work-dates mb-0">Aug 2021 - Mar 2024</p>
-              </div>
-            </div>
-            <p class="card-text text-orange ff-p mt-3 mb-2">Engineering Technical Analyst</p>
-            <ul class="work-highlights mb-3">
-              <li>Built scalable automation frameworks across Linux, cloud, and edge environments.</li>
-              <li>Raised release confidence with repeatable test coverage and issue triage speed.</li>
-            </ul>
-            <p class="text-end mb-0"><a class="card-text text-warning ff-p text-decoration-none" onclick="show_modal('eta')">Read More ></a></p>
-          </div>
-        </div>
-      </article>
-    </div>
-    <div style="color: #DDDDDD;">*</div>
-  </div>
-<div class="modal fade" id="ffa" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content bg-dark text-left work-modal">
-      <div class="modal-header">
-        <div>
-          <p class="text-white mt-0 mb-1 work-modal-title">AI Engineer</p>
-          <p class="work-modal-subtitle mb-0">Freedom Finance Australia | Mar 2026 – Present</p>
-        </div>
+        </article>
       </div>
-      <div class="modal-body">
-        <p class="work-modal-section mb-2">Role Summary</p>
-        <p class="work-modal-text mb-3">
-          I own AI automation at Freedom Finance Australia end to end: scoping which workflows are worth automating, making the architectural calls, building the systems, through to deployment.
-        </p>
-        <p class="work-modal-section mb-2">Key Contributions</p>
-        <ul class="work-modal-list mb-0">
-          <li>Identify workflows worth automating and scope requirements with business stakeholders.</li>
-          <li>Architect, build, and deploy multi-agent AI systems using LangGraph, CrewAI, and AWS Bedrock AgentCore, automating marketing workflows (market research, content generation, email campaigns, social media) and financial advisory processes.</li>
-          <li>Build LLM evaluation pipelines and observability tooling that track model accuracy, latency, and inference cost in production.</li>
-          <li>Apply context engineering and guardrails to keep AI systems secure, governed, and safe to run in a regulated financial environment.</li>
-          <li>Own deployment, from rollout to real-world adoption.</li>
+    </section>
+
+    <section class="block" id="previously">
+      <h2>Previously</h2>
+      <div class="content">
+        <article class="entry">
+          <img class="logo logo-sp" src="images/logos/studypulse.png" alt="StudyPulse" width="560" height="145" loading="lazy">
+          <p class="role"><span class="role-title">AI Engineer, internship</span> <span class="when">March – June 2026</span></p>
+          <p>StudyPulse is a study platform for VCE students.</p>
+          <ul>
+            <li>Built a full-stack exam platform with FastAPI and TypeScript, run in Docker on DigitalOcean.</li>
+            <li>Designed the pipeline that generates exam questions from course material.</li>
+            <li>Added automated grading and difficulty that adjusts to each student's results.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <img class="logo logo-ribbon" src="images/logos/ribbon.svg" alt="Ribbon Communications" width="1022" height="280" loading="lazy">
+          <p class="role"><span class="role-title">Senior Engineering Technical Analyst</span> <span class="when">April – June 2024</span></p>
+          <p class="role"><span class="role-title">Engineering Technical Analyst</span> <span class="when">August 2021 – March 2024</span></p>
+          <p>Bangalore. Test automation and release engineering for Ribbon's session border controllers.</p>
+          <ul>
+            <li>Built a Python test automation framework and CLI configuration tool for the joint Google Voice and Ribbon SBC product.</li>
+            <li>Automated end-to-end SBC testing against real VoIP devices and platforms including Google Voice, BroadSoft and NICE, raising test coverage by 40%.</li>
+            <li>Scripted SBC deployments and upgrades on AWS and Azure and wired the test suites into Jenkins.</li>
+            <li>Wrote tooling that cut repetitive manual testing by about half.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <img class="logo logo-rmit" src="images/logos/rmit.png" alt="RMIT University" width="480" height="167" loading="lazy">
+          <p class="role"><span class="role-title">Peer Mentor, volunteer</span> <span class="when">March – July 2026</span></p>
+          <p>Helped students in Computational Machine Learning, Algorithms &amp; Analysis and Advanced Programming with concepts, debugging and working through problems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <h2>Projects</h2>
+      <div class="content">
+        <article class="project">
+          <h3>Office Assistants</h3>
+          <p>A team of eight AI assistants for a fictional small office, running on made-up data. They build CRM automations, answer questions about clients and the books, draft emails, research markets and repeat browser tasks. Each one stops for a person's approval before changing anything. In a Team Room, a coordinating agent splits a job across the others, and a job that worked can be saved and run on a schedule. Built with Strands Agents on AWS Bedrock AgentCore and deployed as one CDK app. Code and a walkthrough are available on request.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/SudarshananGSS/multi-agent-llm-pipeline" target="_blank" rel="noopener">Multi-agent LLM system for survey analysis</a></h3>
+          <p>Query expansion, hybrid BM25 and FAISS retrieval, LLM reranking and stance classification, tuned with RRF fusion, MMR and RM3 feedback. Reached a Jensen–Shannon score of 0.308.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/SudarshananGSS/multimodal-visual-entailment" target="_blank" rel="noopener">Visual entailment with multimodal deep learning</a></h3>
+          <p>BERT-Small and ResNet-101 combined through gated fusion, compact bilinear pooling and a transformer aggregator. 88.4% accuracy.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/SudarshananGSS/packet-scheduling-rl" target="_blank" rel="noopener">Reinforcement learning for packet scheduling</a></h3>
+          <p>An RL agent that prioritises packets across traffic classes in a simulated router. Queue delay down 35%, throughput up 22%.</p>
+        </article>
+
+        <p class="more-label">Smaller projects</p>
+        <ul class="more">
+          <li><a href="https://github.com/SudarshananGSS/white-blood-cell-classification" target="_blank" rel="noopener">White blood cell classification</a>, a multi-task CNN</li>
+          <li><a href="https://github.com/SudarshananGSS/information-retrieval-pipeline" target="_blank" rel="noopener">Information retrieval pipeline</a> with positional indexing and TF-IDF</li>
+          <li><a href="https://github.com/SudarshananGSS/chatbot-performance-regression" target="_blank" rel="noopener">Chatbot capacity prediction</a> with regression models</li>
+          <li><a href="https://github.com/SudarshananGSS/movie-recommendation-system" target="_blank" rel="noopener">Movie recommender</a> on MovieLens 1M</li>
+          <li><a href="https://github.com/SudarshananGSS/wine-quality-prediction-models" target="_blank" rel="noopener">Wine quality prediction and clustering</a></li>
+          <li><a href="https://github.com/SudarshananGSS/global-digital-connectivity-analysis" target="_blank" rel="noopener">School-age internet connectivity analysis</a> across 180+ countries</li>
+          <li><a href="https://github.com/SudarshananGSS/TheSuperEvent-BookingApp" target="_blank" rel="noopener">Event booking app</a> in JavaFX and SQLite</li>
+          <li><a href="https://github.com/SudarshananGSS/Database-Design-COVID19-Vaccinations" target="_blank" rel="noopener">COVID-19 vaccination database</a> design and SQL analysis</li>
         </ul>
       </div>
-    </div>
-  </div>
-</div>
-<div class="modal fade" id="sp" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content bg-dark text-left work-modal">
-      <div class="modal-header">
-        <div>
-          <p class="text-white mt-0 mb-1 work-modal-title">AI Engineer (Internship)</p>
-          <p class="work-modal-subtitle mb-0">StudyPulse | Mar 2026 – Jun 2026</p>
-        </div>
+    </section>
+
+    <section class="block" id="education">
+      <h2>Education</h2>
+      <div class="content">
+        <article class="entry">
+          <img class="logo logo-rmit" src="images/logos/rmit.png" alt="RMIT University" width="480" height="167" loading="lazy">
+          <p class="role"><span class="role-title">Master of Information Technology, Intelligent Systems</span> <span class="when">2024 – 2026</span></p>
+          <p>Coursework in artificial intelligence, machine learning, deep learning and practical data science.</p>
+        </article>
+        <article class="entry">
+          <img class="logo logo-sj" src="images/logos/stjosephs.png" alt="St. Joseph's College of Engineering" width="148" height="148" loading="lazy">
+          <p class="role"><span class="role-title">Bachelor of Engineering, Electronics and Communication</span> <span class="when">2017 – 2021</span></p>
+          <p>St. Joseph's College of Engineering, Chennai (Anna University). CGPA 9.03 out of 10, ranked 24th of about 15,000 in the university. <a href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Degree-Certificate.pdf" target="_blank" rel="noopener">Degree</a>, <a href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Transcript.pdf" target="_blank" rel="noopener">transcript</a>, <a href="https://github.com/SudarshananGSS/Certificates/blob/main/Bachelors-Anna-University-Rank-Certificate.pdf" target="_blank" rel="noopener">rank certificate</a>.</p>
+        </article>
       </div>
-      <div class="modal-body">
-        <p class="work-modal-section mb-2">Role Summary</p>
-        <p class="work-modal-text mb-3">
-          Building a full-stack AI-driven exam platform with a focus on automated question generation, intelligent grading, and personalised difficulty calibration.
-        </p>
-        <p class="work-modal-section mb-2">Key Contributions</p>
-        <ul class="work-modal-list mb-0">
-          <li>Building a full-stack exam platform with Python FastAPI and TypeScript, containerised with Docker and deployed on Digital Ocean.</li>
-          <li>Designing an AI pipeline to generate contextually relevant exam questions from course material, reducing manual assessment effort.</li>
-          <li>Implementing automated grading of student responses and personalised difficulty adjustment based on individual performance data.</li>
+    </section>
+
+    <section class="block" id="skills">
+      <h2>Skills</h2>
+      <div class="content">
+        <dl class="skills">
+          <dt>Agents and LLMs</dt>
+          <dd>AWS Bedrock AgentCore (Runtime, Gateway, Memory, Identity, Code Interpreter), Strands Agents, Claude Agent SDK, LangGraph, CrewAI, LangChain, MCP, RAG, FAISS, BM25, vector databases, LLM-as-judge evaluation, OpenTelemetry tracing, context engineering, guardrails</dd>
+          <dt>Languages</dt>
+          <dd>Python, TypeScript, JavaScript, Java, SQL, shell</dd>
+          <dt>Backend and cloud</dt>
+          <dd>AWS (CDK, Lambda, Cognito, DynamoDB, CloudFront, EventBridge), Supabase, FastAPI, Flask, Node.js, Docker, Jenkins, Git, Linux, Azure, GCP</dd>
+          <dt>Frontend</dt>
+          <dd>React, TypeScript, Vite, Cloudscape, TanStack Start, Remotion</dd>
+          <dt>Machine learning</dt>
+          <dd>PyTorch, TensorFlow, Keras, Hugging Face, scikit-learn, XGBoost, pandas, NumPy, NLTK</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" id="certifications">
+      <h2>Certifications</h2>
+      <div class="content">
+        <ul class="certs">
+          <li><a href="https://www.credly.com/badges/faea5e7d-fbda-453b-9461-64f3bcb4c370/public_url" target="_blank" rel="noopener">AWS Certified AI Practitioner</a> <span>AWS</span></li>
+          <li><a href="https://learn.microsoft.com/en-us/users/sudarshanangss-9305/credentials/1771599fe1d5f90c" target="_blank" rel="noopener">Azure AI Fundamentals</a> <span>Microsoft</span></li>
+          <li><a href="https://www.udemy.com/certificate/UC-e35c854b-c311-4ee7-9a13-d9ffcd275829/" target="_blank" rel="noopener">Mastering Amazon Bedrock AgentCore</a> <span>Udemy</span></li>
+          <li><a href="https://learn.deeplearning.ai/certificates/0c68322a-12f0-4336-8aa8-2350fdc7ac94" target="_blank" rel="noopener">Agentic AI</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://learn.deeplearning.ai/accomplishments/cfaaac06-809b-475f-9a63-1fac8c5c8a63" target="_blank" rel="noopener">MCP: Build Rich-Context AI Apps with Anthropic</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://learn.deeplearning.ai/accomplishments/14ab26a9-3669-49ce-8981-87e25600cfca" target="_blank" rel="noopener">Agent Skills with Anthropic</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://learn.deeplearning.ai/accomplishments/8df0e5fb-365c-43e9-a02d-49dbd2e6030c" target="_blank" rel="noopener">Safe and Reliable AI via Guardrails</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://learn.deeplearning.ai/accomplishments/a7e734ff-23be-440f-a8de-94b7edc8fa7d" target="_blank" rel="noopener">AI Agents in LangGraph</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://learn.deeplearning.ai/accomplishments/59338dec-594a-45aa-8d1d-a5f4b00c082a" target="_blank" rel="noopener">Multi AI Agent Systems with crewAI</a> <span>DeepLearning.AI</span></li>
+          <li><a href="https://www.linkedin.com/learning/certificates/89063031f4280d38def34a4cfa0775b9b6016fabd9e4d50d000c238b96ac8c22/" target="_blank" rel="noopener">Build Your Own AI Lab</a> <span>LinkedIn Learning</span></li>
+          <li>AI Engineering Course <span>InterviewReady</span></li>
         </ul>
       </div>
-    </div>
+    </section>
+
+    <section class="block" id="contact">
+      <h2>Contact</h2>
+      <div class="content">
+        <p>Email is the best way to reach me: <a href="mailto:sudarshanangss@gmail.com">sudarshanangss@gmail.com</a>. I'm also on <a href="https://www.linkedin.com/in/sudarshanan-santharam-9a596a192/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Last updated December 2026</p>
+    </footer>
   </div>
-</div>
-<div class="modal fade" id="seta" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content bg-dark text-left work-modal">
-      <div class="modal-header">
-        <div>
-          <p class="text-white mt-0 mb-1 work-modal-title">Senior Engineering Technical Analyst</p>
-          <p class="work-modal-subtitle mb-0">Ribbon Communications | Apr 2024 - Jun 2024</p>
-        </div>
-      </div>
-      <div class="modal-body">
-        <p class="work-modal-section mb-2">Role Summary</p>
-        <p class="work-modal-text mb-3">
-          Directed test automation and performance validation programs for VoIP and SBC platforms, with focus on release reliability and operational efficiency.
-        </p>
-        <p class="work-modal-section mb-2">Key Contributions</p>
-        <ul class="work-modal-list mb-0">
-          <li>Modernized CI/CD and automation workflows using Git, Jenkins, and Python, improving release throughput and consistency.</li>
-          <li>Provided technical leadership on SIP protocol behavior, cloud deployment patterns, and high-priority production issue resolution.</li>
-          <li>Designed shell and Python tooling that reduced repetitive manual testing effort by approximately 50%.</li>
-          <li>Raised validation quality across critical communication features through rigorous performance and stability test coverage.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="modal fade" id="eta" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content bg-dark text-left work-modal">
-      <div class="modal-header">
-        <div>
-          <p class="text-white mt-0 mb-1 work-modal-title">Engineering Technical Analyst</p>
-          <p class="work-modal-subtitle mb-0">Ribbon Communications | Aug 2021 - Mar 2024</p>
-        </div>
-      </div>
-      <div class="modal-body">
-        <p class="work-modal-section mb-2">Role Summary</p>
-        <p class="work-modal-text mb-3">
-          Built and maintained automation frameworks for communication systems testing, enabling stable and scalable delivery across Linux, cloud, and edge environments.
-        </p>
-        <p class="work-modal-section mb-2">Key Contributions</p>
-        <ul class="work-modal-list mb-0">
-          <li>Engineered and maintained test automation frameworks using Perl, Python, and shell scripting for repeatable, efficient validation.</li>
-          <li>Administered Linux-based application and server environments to sustain system availability and reliability targets.</li>
-          <li>Executed SIP and SBC feature validation for enterprise and carrier-grade deployments, including complex troubleshooting scenarios.</li>
-          <li>Contributed to API design and testing aligned with REST standards to improve integration quality and maintainability.</li>
-          <li>Partnered with cross-functional engineering teams to resolve defects rapidly and deliver production-ready software increments.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-<!--div class="container-fluid text-justify bg-clr" id="leader">
-    <p class="text-dark mt-3 fs-h1 text-center">Achievements</p>
-    <div class="row column-lg">
-      <div class="col-md-2"></div>
-      <div class="col-md-8">
-        <div id="ldrCarousel" class="carousel slide bg-dark rounded mb-5" data-bs-touch="false" data-bs-interval="false">
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center fs-3 mt-2">2017 - Present</p>
-                <ol>
-                  <li class="mt-3 text-warning">
-                    <p class="mb-0 text-orange">Professional Achievements and Recognitions at Ribbon Communications and Ribbon Communications.</p>
-                    <ul class="mb-2">
-                      <li class="ms-3">Individual Excellence Award (2018): For recreating critical Algar customer issue and automating complex performance feature automation.
-                      </li>
-                      <li class="ms-3">Team Excellence Award (2016): Honored for identifying 100+ legacy bugs and automating load scenarios in the DSP code using PACKETART.
-                      </li>
-                      <li class="ms-3">Inspire Award (2021): Recognized for exceptional contributions to SWELite 10.0 CNF performance testing, demonstrating dedication during late nights and weekends.
-                      </li>
-                      <li class="ms-3">Spot Award (Ribbon Communications): Awarded for outstanding efforts in resolving Algar customer issues through rigorous testing.
-                      </li>
-                    </ul>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/IndvidualExcellence.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/IndvidualExcellence.png" alt="Individual Excellence Award" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/TeamExcellenceAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/TeamExcellenceAward.png" alt="SpotAward" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/InspireAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/InspireAward.png" alt="InspireAward" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/SpotAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/SpotAward.png" alt="SpotAward" loading="lazy" decoding="async"/></a>
-                </ol>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center fs-3 mt-2">2014 - Present</p>
-                <ol>
-                  <li class="mt-3 text-warning">
-                    <p class="mb-0 text-orange">Leadership and Volunteer Activities:</p>
-                    <ul class="mb-2">
-                      <li class="ms-3">
-                        Volunteered and led the Ribbon Day of Service, an initiative dedicated to celebrating employees and fostering a spirit of giving and volunteerism. As part of this 
-                        meaningful event, we invited visually challenged individuals and organized a special treat for them, contributing to Ribbon’s long-standing tradition of giving back to local communities and making a positive impact.
-                      </li>
-                      <li class="ms-3">
-                        Conducted interviews and provided comprehensive training to new hires, ensuring they gained a clear understanding of the company's processes and culture.
-                      </li>
-                      <li class="ms-3">
-Ribbon Hackathon Participant: Collaborated on Good to Go, a project designed for pre-checking configurations and performance tuning before running performance automation on SBC. Contributed to solutions aimed at optimizing Ribbon’s work culture and processes.
-                      </li>
-                    </ul>
-                  </li>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_1.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_1.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_2.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_2.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_3.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_3.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_4.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_4.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                  <a href="https://payalrashinkar.github.io/Personal-Website/images/GoodToGo.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/GoodToGo.png" alt="Hackathon Project" loading="lazy" decoding="async"/></a>
-                </ol>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center fs-3 mt-2">2010 - 2014</p>
-                <ol>
-                  <li class="mt-3 text-warning">
-                    <span class="text-orange">Captain of the Chess Team, NIE Mysore:</span> Led the team to secure first place in competitions for three consecutive years.
-                  </li>
-                  <li class="mt-3 text-warning">
-                    <span class="text-orange">Undergrad Mentor:</span> Conducted proactive mentoring sessions to strengthen skills in algorithms, logical reasoning, and problem-solving; Provided detailed code reviews and constructive feedback.
-                  </li>
-                              
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/1chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/1chess.png" alt="Chess News" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/2chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/2chess.png" alt="Chess 2010" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/3chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/3chess.png" alt="Chess 2011" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/4chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/4chess.png" alt="Chess 2012" loading="lazy" decoding="async"/></a>
-                
-                </ol>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#ldrCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#ldrCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-          </button>
-        </div>
-      </div>
-      <div class="col-md-2"></div>
-    </div>
-    <div class="row column-sm">
-      <div class="col-sm-12">
-        <div id="ldrCarousel1" class="carousel slide bg-dark rounded mb-5" data-bs-touch="false" data-bs-interval="false">
-          <div class="carousel-inner">
-                        <div class="carousel-item active">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center mt-2 ff-head">2014 - Present</p>
-                <ol>
-                  <li class="mt-3 text-warning ff-p">
-                    <p class="mb-0 text-orange">Professional Achievements and Recognitions at Ribbon Communications and Ribbon Communications.:</p>
-                    <ul class="mb-2">
-                      <li class="ms-3">Individual Excellence Award (2018): For recreating critical Algar customer issue and automating complex performance feature automation.
-                      </li>
-                      <li class="ms-3">Team Excellence Award (2016): Honored for identifying 100+ legacy bugs and automating load scenarios in the DSP code using PACKETART.
-                      </li>
-                      <li class="ms-3">Inspire Award (2021): Recognized for exceptional contributions to SWELite 10.0 CNF performance testing, demonstrating dedication during late nights and weekends.
-                      </li>
-                      <li class="ms-3">Spot Award (Ribbon Communications): Awarded for outstanding efforts in resolving Algar customer issues through rigorous testing.
-                      </li>
-                    </ul>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/IndvidualExcellence.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/IndvidualExcellence.png" alt="Individual Excellence Award" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/TeamExcellenceAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/TeamExcellenceAward.png" alt="SpotAward" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/InspireAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/InspireAward.png" alt="InspireAward" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/SpotAward.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/SpotAward.png" alt="SpotAward" loading="lazy" decoding="async"/></a>
-                  </li>
-                </ol>
-              </div>
-            </div>
-                        <div class="carousel-item">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center mt-2 ff-head">2014 - Present</p>
-                <ol>
-                  <li class="mt-3 text-warning ff-p">
-                    <p class="mb-0 text-orange">Leadership and Volunteer Activities:</p>
-                    <ul class="mb-2">
-                      <li class="ms-3">
-                        Volunteered and led the Ribbon Day of Service, an initiative dedicated to celebrating employees and fostering a spirit of giving and volunteerism. As part of this 
-                        meaningful event, we invited visually challenged individuals and organized a special treat for them, contributing to Ribbon’s long-standing tradition of giving back to local communities and making a positive impact.
-                      </li>
-                      <li class="ms-3">
-                        Conducted interviews and provided comprehensive training to new hires, ensuring they gained a clear understanding of the company's processes and culture.
-                      </li>
-                      <li class="ms-3">
-Ribbon Hackathon Participant: Collaborated on Good to Go, a project designed for pre-checking configurations and performance tuning before running performance automation on SBC. Contributed to solutions aimed at optimizing Ribbon’s work culture and processes.
-                      </li>
-                    </ul>
-                  </li>
-                                      <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_1.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_1.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_2.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_2.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_3.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_3.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/dos_4.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/dos_4.png" alt="Day of Service at Ribbon" loading="lazy" decoding="async"/></a>
-                  <a href="https://payalrashinkar.github.io/Personal-Website/images/GoodToGo.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/GoodToGo.png" alt="Hackathon Project" loading="lazy" decoding="async"/></a>
-                </ol>
-              </div>
-            </div>
-                        <div class="carousel-item">
-              <div class="mx-auto text-start w-75">
-                <p class="text-white text-center mt-2 ff-head">2010 - 2014</p>
-                <ol>
-                  <li class="mt-3 text-warning">
-                    <span class="text-orange">Captain of the Chess Team, NIE Mysore:</span> Led the team to secure first place in competitions for three consecutive years.
-                  </li>
-                  <li class="mt-3 text-warning">
-                    <span class="text-orange">Undergrad Mentor:</span> Conducted proactive mentoring sessions to strengthen skills in algorithms, logical reasoning, and problem-solving; Provided detailed code reviews and constructive feedback.
-                  </li>
-                              
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/1chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/1chess.png" alt="Chess News" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/2chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/2chess.png" alt="Chess 2010" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/3chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/3chess.png" alt="Chess 2011" loading="lazy" decoding="async"/></a>
-                    <a href="https://payalrashinkar.github.io/Personal-Website/images/4chess.png" target="_blank"><img class="ldr_img" src="https://payalrashinkar.github.io/Personal-Website/images/4chess.png" alt="Chess 2012" loading="lazy" decoding="async"/></a>
-                </ol>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#ldrCarousel1" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#ldrCarousel1" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div-->
-  <div class="container-fluid text-center" id="volunteer">
-    <p class="text-dark mt-3 fs-h1">Volunteering</p>
-    <p class="work-intro mx-auto mb-4">
-      Giving back to the student community through peer mentoring and hands-on technical guidance.
-    </p>
-    <div class="work-timeline mx-auto">
-      <article class="work-item">
-        <span class="work-marker" aria-hidden="true"></span>
-        <div class="card bg-dark border border-secondary work-card work-content">
-          <div class="card-body text-start">
-            <div class="work-brand">
-              <img class="work-logo" src="images/rmit_logo_resize.jpg" alt="RMIT University Logo" loading="lazy">
-              <div>
-                <p class="card-text text-white mb-1 fw-bold">RMIT University</p>
-                <p class="work-dates mb-0">Mar 2026 – Jul 2026</p>
-              </div>
-            </div>
-            <p class="card-text text-orange ff-p mt-3 mb-2">Peer Mentor</p>
-            <ul class="work-highlights mb-0">
-              <li>Mentored peers across Computational Machine Learning, Algorithms &amp; Analysis, and Advanced Programming — providing hands-on guidance in concept clarification, code debugging, and structured problem-solving.</li>
-              <li>Facilitated peer learning sessions that bridge theory and practice, helping students build technical confidence aligned with real-world industry expectations.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-    </div>
-    <div style="color: #f3f6fa;">*</div>
-  </div>
-  <footer class="bg-dark site-footer">
-    <p class="text-dark mt-0 mb-0">*</p>
-    <p class="text-white fs-h2 text-center mb-1">Contact Me</p>
-    <p class="text-center footer-cta mb-2">Open to AI engineering and agentic systems opportunities.</p>
-    <div class="mx-auto text-center">
-      <a href="https://www.linkedin.com/in/sudarshanan-santharam-9a596a192/" target="_blank"><img class="contact ms-3 mt-3 pulse" src="images/linkedin.png" alt="LinkedIn" loading="lazy" decoding="async"/></a>
-      <a href="https://github.com/SudarshananGSS" target="_blank"><img class="contact ms-3 mt-3 pulse" src="images/github1.png" alt="GitHub" loading="lazy" decoding="async"/></a>
-      <a href="mailto:sudarshanangss@gmail.com" target="_blank"><img class="contact ms-3 mt-3 pulse" src="images/gmail.png" alt="Gmail" loading="lazy" decoding="async"/></a>
-      <a href="SudarshananResume_1.pdf" target="_blank" download><img class="contact ms-3 mt-3 pulse" src="images/curriculum-vitae.png" alt="Resume" loading="lazy" decoding="async"/></a>
-    </div>
-    <div class="text-center mt-3">
-      <a class="footer-cta-btn" href="mailto:sudarshanangss@gmail.com">Contact for Opportunities</a>
-    </div>
-    <p class="text-center footer-updated mt-3 mb-0">Last updated: May 22, 2026</p>
-    <p class="text-center text-warning mt-3 mb-0 ftext">
-      Copyright &#169; <a class="text-warning text-decoration-none" target="_self">2026 Sudarshanan.</a> All rights reserved.
-    </p>
-    <p class="text-dark mt-0 mb-0">*</p>
-  </footer>
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 </body>
 </html>
