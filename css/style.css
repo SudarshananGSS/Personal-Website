@@ -185,3 +185,5 @@ h1 {
   a { text-decoration: none; }
   .block { break-inside: avoid; margin-top: 28px; }
 }
+
+.entry > .role-next { margin-top: 26px; }

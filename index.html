@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sudarshanan · AI Engineer</title>
-  <meta name="description" content="Sudarshanan is an AI Engineer at Freedom Finance Australia in Melbourne, building multi-agent AI systems with LangGraph, CrewAI and AWS Bedrock AgentCore.">
+  <meta name="description" content="Sudarshanan is an AI Engineer at Freedom Finance Australia in Melbourne, building AI agents and web applications on AWS with Python and TypeScript.">
   <meta property="og:title" content="Sudarshanan · AI Engineer">
   <meta property="og:description" content="AI Engineer at Freedom Finance Australia, Melbourne.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
@@ -28,8 +28,8 @@
     </header>
 
     <div class="bio">
-      <p>I'm an AI engineer at <a href="https://ffau.com.au" target="_blank" rel="noopener">Freedom Finance Australia</a>, a financial advice firm. Since March 2026 I've built its marketing pipeline, which is in production, its Digital Workforce of AI agents for staff, and the agentic version of its document generation tool. They run on AWS Bedrock AgentCore with Claude models hosted in Australia, and nothing they produce goes live without a person's approval.</p>
-      <p>Before moving into AI I spent nearly three years at Ribbon Communications in Bangalore, building test automation and CI/CD for VoIP and session border controller releases. I hold a Master of IT in Intelligent Systems from RMIT University.</p>
+      <p>I'm an AI engineer at <a href="https://ffau.com.au" target="_blank" rel="noopener">Freedom Finance Australia</a>, a financial advice firm. I design the architecture of its AI agent platform on AWS, and build the agents and web applications that the advice, marketing and finance teams use to automate CRM, marketing, accounting and advice processes. Staff approve what an agent does before it changes a business system.</p>
+      <p>Before that I spent nearly three years at Ribbon Communications in Bangalore as a verification engineer, automating testing and cloud deployment for its session border controllers. I hold a Master of IT in Intelligent Systems from RMIT University.</p>
       <p class="links">
         <a href="mailto:sudarshanangss@gmail.com">sudarshanangss@gmail.com</a>
         <a href="https://www.linkedin.com/in/sudarshanan-santharam-9a596a192/" target="_blank" rel="noopener">LinkedIn</a>
@@ -44,38 +44,38 @@
         <article class="entry entry-main">
           <img class="logo logo-ff" src="images/logos/freedom-finance.png" alt="Freedom Finance Australia" width="480" height="196">
           <p class="role"><span class="role-title">AI Engineer</span> <span class="when">March 2026 – present</span></p>
-          <p>I own AI automation across the business: deciding with staff what is worth automating, designing and building it, and getting it into daily use. I also wrote the firm's AI strategy: which agent frameworks to use, deploying on Bedrock AgentCore, keeping client data and models in Australia, leaving calculations to code rather than models, and having a person review anything regulated.</p>
+          <ul>
+            <li>Analyse business processes to find manual work and gaps, turn them into software requirements, and recommend architecture and technical direction to company leadership.</li>
+            <li>Design the AI agent platform on Amazon Bedrock AgentCore, with shared sign-in, a shared interface and separate environments.</li>
+            <li>Develop and maintain AI agents and web applications in Python and TypeScript, integrated with Zoho One, Xero and Microsoft 365.</li>
+            <li>Build ETL pipelines that bring data from business systems and external sources into Supabase and Amazon RDS, plus scheduled rule-based automations.</li>
+            <li>Test the applications, evaluate agent responses and trace agent behaviour to find and fix failures.</li>
+            <li>Secure them with multi-factor authentication, role-based access, firewall rules, audit logging and security testing.</li>
+            <li>Deploy to AWS with CDK and GitHub Actions, support releases and write the technical documentation.</li>
+          </ul>
 
           <div class="work">
-            <p class="role"><span class="role-title">Marketing pipeline</span> <span class="when">In production</span></p>
-            <p>An agent that takes a campaign from CRM data and web research through to written content, images, social posts, blogs and email campaigns, then loads them into Zoho. It runs in eight phases, each a separate call on AgentCore with its own tool list and spending cap, and reaches more than 50 tools through an MCP gateway. A second model checks every piece against an eight-point AFSL compliance checklist and sends it back for up to three rounds of revision. Nothing is published until someone other than the requester approves it, and every approval is logged. The marketing and compliance team use it.</p>
+            <p class="role"><span class="role-title">Marketing pipeline</span></p>
+            <p>An agent that takes a campaign from CRM data and web research through to written content, images, social posts, blogs and email campaigns, then loads them into Zoho. It runs in eight phases, each a separate call on AgentCore with its own tool list and spending cap, and reaches more than 50 tools through an MCP gateway. A second model checks every piece against an eight-point AFSL compliance checklist and sends it back for up to three rounds of revision. Nothing is published until someone other than the requester approves it, and every approval is logged.</p>
             <p class="note">Claude Agent SDK, AgentCore Runtime and Gateway, MCP, Supabase, TanStack Start on Vercel, OpenTelemetry</p>
           </div>
 
           <div class="work">
-            <p class="role"><span class="role-title">Digital Workforce</span> <span class="when">Deployed, parts in testing</span></p>
-            <p>The firm's set of AI agents for staff. Each agent does one job, and they share one sign-in with MFA, one staff portal and one interface. All of them run on AgentCore with Claude models hosted in Australia, and any write to the CRM or the books waits for a person to approve it.</p>
-            <ul>
-              <li><strong>CRM automation agent.</strong> Writes, deploys and fixes Zoho CRM functions and workflow rules from a plain-English request, with separate sandbox and production environments. Its stack also carries the shared platform: role-based sign-in, the portal, the web firewall and audit logging. I set up online evaluation for it with six AgentCore evaluators, from goal success to tool selection.</li>
-              <li><strong>CRM data analyst.</strong> Answers questions about the client book by writing CRM queries through read-only tools, and returns tables, charts and Excel files. I wrote LLM-as-judge evaluators for its query accuracy and answer quality.</li>
-              <li><strong>Xero accounting agent.</strong> Lets finance staff query the books and prepare bookkeeping, acting in Xero as the signed-in user. Each of the 39 Xero tools it can call is classified by risk, and payments, journals and voids need a second approver. It currently runs against Xero's demo company.</li>
-              <li><strong>Investment research agent.</strong> Researches ASX ETFs, LICs and shares with multi-agent LangGraph runs. A person starts each run, spending is capped, and a page compares past calls with what happened three months later.</li>
-              <li><strong>Email campaign agent.</strong> Drafts campaign emails from the firm's templates, checks them for the required advice and past-performance warnings, and passes approved drafts to Zoho Marketing Automation. It never sends.</li>
-              <li><strong>Client insights agent.</strong> A prototype that maps clients, households and referrers as a graph, so far on made-up data.</li>
-            </ul>
-            <p class="note">Strands Agents, AgentCore Runtime, Gateway, Memory, Identity and Code Interpreter, MCP, LangGraph, Cognito, AWS WAF and CloudTrail, AWS CDK, a shared React and Cloudscape UI package</p>
+            <p class="role"><span class="role-title">Digital Workforce</span></p>
+            <p>The firm's platform of AI agents for different teams, covering day-to-day CRM, data, accounting, investment and marketing. The agents share one secure sign-in and run on AWS Bedrock AgentCore with models hosted in Australia. A person approves any change before it is made.</p>
+            <p class="note">Strands Agents, LangGraph, AWS Bedrock AgentCore, MCP, AWS CDK</p>
           </div>
 
           <div class="work">
-            <p class="role"><span class="role-title">Document generation</span> <span class="when">In development</span></p>
+            <p class="role"><span class="role-title">Document generation</span></p>
             <p>Advisers use an internal app to turn a household's details into formal client documents. I'm building its agentic version:</p>
             <ul>
               <li>a LangGraph pipeline that writes, checks and repairs each section;</li>
               <li>strategy and product agents whose suggestions the adviser accepts or rejects;</li>
               <li>a copilot that can only propose edits, never make them.</li>
             </ul>
-            <p>It is tested against a frozen set of approved documents. A learning loop that picks up patterns from advisers' edits runs in shadow mode, so nothing it learns reaches advisers yet. I also moved the app's backend onto AWS in a development environment.</p>
-            <p>Before this, I built a prototype that takes an adviser's meeting transcript through a 25-step LangGraph pipeline to a file note, fact-find and draft document, stopping five times for the adviser to review.</p>
+            <p>It is tested against a frozen set of approved documents. I'm also building a learning loop that picks up patterns from advisers' edits, and moving the app's backend onto AWS.</p>
+            <p>Before this, I built a system that takes an adviser's meeting transcript through a 25-step LangGraph pipeline to a file note, fact-find and draft document, stopping five times for the adviser to review.</p>
             <p class="note">LangGraph, Strands Agents, AgentCore Runtime and Memory, AWS CDK, Lambda, Cognito</p>
           </div>
 
@@ -107,14 +107,27 @@
 
         <article class="entry">
           <img class="logo logo-ribbon" src="images/logos/ribbon.svg" alt="Ribbon Communications" width="1022" height="280" loading="lazy">
-          <p class="role"><span class="role-title">Senior Engineering Technical Analyst</span> <span class="when">April – June 2024</span></p>
-          <p class="role"><span class="role-title">Engineering Technical Analyst</span> <span class="when">August 2021 – March 2024</span></p>
-          <p>Bangalore. Test automation and release engineering for Ribbon's session border controllers.</p>
+          <p class="role"><span class="role-title">Verification Engineering Sr. Technical Analyst</span> <span class="when">March – June 2024</span></p>
           <ul>
-            <li>Built a Python test automation framework and CLI configuration tool for the joint Google Voice and Ribbon SBC product.</li>
-            <li>Automated end-to-end SBC testing against real VoIP devices and platforms including Google Voice, BroadSoft and NICE, raising test coverage by 40%.</li>
-            <li>Scripted SBC deployments and upgrades on AWS and Azure and wired the test suites into Jenkins.</li>
-            <li>Wrote tooling that cut repetitive manual testing by about half.</li>
+            <li>Extended and maintained the automation code base to support new SBC features and software releases.</li>
+            <li>Analysed automated test results and coverage data to report release quality to stakeholders.</li>
+            <li>Reviewed test and deployment processes and proposed automation improvements to engineering leads.</li>
+            <li>Reviewed code from new team members and peers and helped them clear blockers.</li>
+            <li>Supported customers, including Google Voice, with deployment and configuration issues.</li>
+            <li>Wrote user guides for the cloud and edge software products, and documented lab set-up and automation procedures.</li>
+          </ul>
+
+          <p class="role role-next"><span class="role-title">Verification Engineering Technical Analyst</span> <span class="when">August 2021 – February 2024</span></p>
+          <ul>
+            <li>Designed and built a modular Python automation framework for the joint Google Voice and Ribbon Session Border Controller (SBC) solution.</li>
+            <li>Built the Google Voice Easy Config Wizard, a Python tool that generated and applied SBC configuration for enterprise deployments.</li>
+            <li>Scripted SBC deployment, configuration and upgrades on AWS and OpenStack in Python and Shell, replacing manual installation.</li>
+            <li>Automated SBC configuration and end-to-end SIP calls on physical VoIP phones through the SBC REST APIs, in Python and Perl.</li>
+            <li>Put the test suites into Jenkins pipelines so new SBC builds were deployed and tested automatically.</li>
+            <li>Automated interoperability testing with Google Voice, BroadSoft and NICE recording servers, raising test coverage by 40%.</li>
+            <li>Configured TLS certificates and encryption and verified TLS SIP call flows.</li>
+            <li>Wrote security and performance test tools for the Ribbon Edge 8000 series.</li>
+            <li>Found root causes of defects from SIP traces, packet captures and SBC logs.</li>
           </ul>
         </article>
 
@@ -183,9 +196,9 @@
           <dt>Agents and LLMs</dt>
           <dd>AWS Bedrock AgentCore (Runtime, Gateway, Memory, Identity, Code Interpreter), Strands Agents, Claude Agent SDK, LangGraph, CrewAI, LangChain, MCP, RAG, FAISS, BM25, vector databases, LLM-as-judge evaluation, OpenTelemetry tracing, context engineering, guardrails</dd>
           <dt>Languages</dt>
-          <dd>Python, TypeScript, JavaScript, Java, SQL, shell</dd>
+          <dd>Python, TypeScript, JavaScript, Java, Perl, SQL, shell</dd>
           <dt>Backend and cloud</dt>
-          <dd>AWS (CDK, Lambda, Cognito, DynamoDB, CloudFront, EventBridge), Supabase, FastAPI, Flask, Node.js, Docker, Jenkins, Git, Linux, Azure, GCP</dd>
+          <dd>AWS (CDK, Lambda, Cognito, DynamoDB, CloudFront, EventBridge, RDS), GitHub Actions, Supabase, FastAPI, Flask, Node.js, Docker, Jenkins, Git, Linux, Azure, GCP</dd>
           <dt>Frontend</dt>
           <dd>React, TypeScript, Vite, Cloudscape, TanStack Start, Remotion</dd>
           <dt>Machine learning</dt>
